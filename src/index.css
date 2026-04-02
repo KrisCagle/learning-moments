@@ -1,3 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap');
+
+:root {
+  --dark: #95cec9;
+  --offWhite: #5843b6;
+  --primary: #e94560;
+}
+
+/* delete your first body rule */
+
+/* then find the body rule inside the reset and update it: */
+body {
+  line-height: 1;
+  font-family: "Quicksand", sans-serif; /* add this here */
+}
 /*Reset Default Styling
 --------------------------------------------------------------*/
 html,
@@ -85,7 +100,6 @@ video {
   padding: 0;
   border: 0;
   font-size: 100%;
-  font: inherit;
   vertical-align: baseline;
 }
 /* HTML5 display-role reset for older browsers */

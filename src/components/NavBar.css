@@ -1,0 +1,33 @@
+.navbar {
+  display: flex;
+  justify-content: space-between; /* this is the key change */
+  align-items: center;
+  background-color: var(--dark);
+  margin: 0;
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+.navbar-item {
+  flex: 1;                  /* each item takes equal space */
+  list-style-type: none;
+  text-align: center;
+  color: var(--offWhite);
+  padding: 0.5rem;          /* gives each item some width */
+}
+
+.navbar-logout {
+  flex: 0;
+  margin-left: auto;
+  padding: 0.5rem;
+}
+.navbar-link {
+  color: var(--offWhite);
+  text-decoration: none;
+  font-family: "Quicksand", sans-serif;
+  letter-spacing: 1px;
+}
+  .navbar-link:hover {
+    color: var(--primary);
+  }
